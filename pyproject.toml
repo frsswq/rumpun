@@ -8,11 +8,17 @@ version = "0.1.0"
 description = "CPU-friendly machine learning for job-to-competency matching, proficiency estimation, and job-family similarity."
 readme = "README.md"
 license = { text = "MIT" }
-requires-python = ">=3.12"
+requires-python = ">=3.12,<3.13"
 dependencies = [
     "duckdb>=1.2.0",
+    "huggingface-hub>=0.28.0",
+    "lightgbm>=4.5.0",
+    "onnxruntime>=1.20.0",
     "polars>=1.20.0",
     "scikit-learn>=1.6.0",
+    "sentence-transformers>=3.4.0",
+    "tokenizers>=0.21.0",
+    "torch>=2.5.0",
 ]
 
 [dependency-groups]
@@ -21,6 +27,14 @@ dev = [
     "ruff>=0.9.0",
     "ty>=0.0.1a7",
 ]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/rumpun"]

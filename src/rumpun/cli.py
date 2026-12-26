@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 
+from rumpun.eval.benchmark_m2 import run_milestone2_benchmark
 from rumpun.ingest.build_graph import build_milestone1
 from rumpun.ingest.download import download_milestone1
 
@@ -30,6 +31,18 @@ def main(argv: list[str] | None = None) -> int:
     all_parser.add_argument("--force", action="store_true", help="Re-download existing files")
     all_parser.add_argument("--seed", type=int, default=42, help="Deterministic split seed")
 
+    m2_parser = sub.add_parser(
+        "benchmark-m2",
+        help="Run Milestone 2 baseline ladder (lexical, ONNX E5, JobBERT-v2/v3, tabular)",
+    )
+    m2_parser.add_argument("--seed", type=int, default=42, help="Deterministic seed")
+    m2_parser.add_argument("--max-threads", type=int, default=3, help="CPU thread cap (<=3)")
+    m2_parser.add_argument(
+        "--skip-jobbert-v3",
+        action="store_true",
+        help="Skip JobBERT-v3 for faster iteration",
+    )
+
     args = parser.parse_args(argv)
 
     if args.command in ("download", "all"):
@@ -44,6 +57,18 @@ def main(argv: list[str] | None = None) -> int:
             f"(ESCO occ={diagnostics['esco']['occupations_clean']}, "
             f"O*NET occ={diagnostics['onet']['occupations_clean']}, "
             f"crosswalk={diagnostics['crosswalk']['rows_matched_both']})"
+        )
+
+    if args.command == "benchmark-m2":
+        report = run_milestone2_benchmark(
+            repo_root=args.repo_root,
+            max_threads=args.max_threads,
+            seed=args.seed,
+            include_jobbert_v3=not args.skip_jobbert_v3,
+        )
+        print(
+            "Completed Milestone 2 baseline benchmark -> data/manifests/milestone2_baselines.md "
+            f"(wall={report['wall_clock_seconds']}s, peak_rss={report['peak_rss_gib_overall']} GiB)"
         )
 
     return 0
