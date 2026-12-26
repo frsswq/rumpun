@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+*.egg-info/
+
+# Local data and model artifacts (downloaded from web or generated locally)
+data/raw/
+data/processed/
+data/manifests/*.local.json
+out/
+models/
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.sqlite
+*.db
+*.pdf
+*.zip
+*.tar.gz
+*.csv
+*.tsv
+*.xlsx
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.bin
+
+# Environment and editor state
+.env
+.env.*
+.DS_Store
+.vscode/
