@@ -1,0 +1,246 @@
+{
+  "generated_utc": "2026-12-26T06:58:11Z",
+  "seed": 42,
+  "duckdb_path": "data/processed/rumpun.duckdb",
+  "table_row_counts": {
+    "onet_occupations": 1016,
+    "onet_job_titles": 54269,
+    "onet_tasks": 18838,
+    "onet_tasks_to_dwas": 24087,
+    "onet_job_zones": 923,
+    "onet_software_skills": 31821,
+    "onet_ratings": 199784,
+    "esco_occupations": 3007,
+    "esco_skills": 13896,
+    "esco_occ_skill_relations": 123788,
+    "esco_skill_skill_relations": 5899,
+    "esco_isco_groups": 619,
+    "esco_skill_groups": 640,
+    "esco_broader_skill_relations": 20656,
+    "crosswalk_esco_onet_raw": 4253,
+    "crosswalk_esco_onet": 4210,
+    "skillspan_esco_eval": 3167,
+    "splits_esco_standalone": 3007,
+    "splits_onet_standalone": 1016,
+    "splits_esco_joint": 3007,
+    "splits_onet_joint": 1016
+  },
+  "integrity_checks": {
+    "esco_rel_missing_occ": 0,
+    "esco_rel_missing_skill": 0,
+    "onet_ratings_missing_occ": 0,
+    "crosswalk_missing_esco": 0,
+    "crosswalk_missing_onet": 0
+  },
+  "onet": {
+    "occupations_raw": 1016,
+    "occupations_clean": 1016,
+    "broad_groups": 460,
+    "alternate_titles": 54269,
+    "task_statements": 18838,
+    "tasks_to_dwas": 24087,
+    "job_zones": 923,
+    "software_skills": 31821,
+    "ratings_raw": 218400,
+    "ratings_clean": 199784,
+    "ratings_dropped_recommend_suppress": 5159,
+    "ratings_dropped_not_relevant": 13457,
+    "ratings_dropped_null_value": 0,
+    "human_rater_se_floor": {
+      "LV": {
+        "rows_with_se": 83613,
+        "mean_standard_error": 0.2168,
+        "median_standard_error": 0.183,
+        "p90_standard_error": 0.4264,
+        "target_std": 1.0819,
+        "unique_elements": 120,
+        "unique_occupations": 910
+      },
+      "IM": {
+        "rows_with_se": 100653,
+        "mean_standard_error": 0.1531,
+        "median_standard_error": 0.1637,
+        "p90_standard_error": 0.2783,
+        "target_std": 0.9132,
+        "unique_elements": 120,
+        "unique_occupations": 910
+      }
+    }
+  },
+  "esco": {
+    "occupations_raw": 3007,
+    "occupations_dropped_deprecated": 0,
+    "occupations_dropped_missing_description": 0,
+    "occupations_clean": 3007,
+    "isco_minor_groups": 125,
+    "duplicate_normalized_descriptions": 0,
+    "skills_raw": 13896,
+    "skills_dropped_deprecated": 0,
+    "skills_dropped_missing_description": 0,
+    "skills_clean": 13896,
+    "occ_skill_relations_raw": 123855,
+    "occ_skill_relations_clean": 123788,
+    "occ_skill_relations_dropped_orphan": 67,
+    "essential_links": 64891,
+    "optional_links": 58897,
+    "skill_skill_relations_clean": 5899,
+    "lexical_overlap_audit": {
+      "essential": {
+        "pairs": 64891,
+        "mean_token_containment": 0.2203,
+        "exact_label_token_match_rate": 0.0271,
+        "half_or_more_token_match_rate": 0.2039,
+        "zero_token_overlap_rate": 0.4717
+      },
+      "optional": {
+        "pairs": 58897,
+        "mean_token_containment": 0.1537,
+        "exact_label_token_match_rate": 0.0068,
+        "half_or_more_token_match_rate": 0.1234,
+        "zero_token_overlap_rate": 0.5882
+      }
+    }
+  },
+  "crosswalk": {
+    "rows_raw": 4253,
+    "rows_matched_both": 4210,
+    "esco_occupations_linked": 2609,
+    "esco_coverage_rate": 0.8676,
+    "onet_occupations_linked": 940,
+    "onet_coverage_rate": 0.9252,
+    "match_type_counts": {
+      "broadMatch": 2053,
+      "closeMatch": 1432,
+      "exactMatch": 498,
+      "narrowMatch": 227
+    }
+  },
+  "skillspan_esco": {
+    "tech_val": {
+      "total_rows": 293,
+      "unique_sentences": 101,
+      "rows_with_esco_label": 153,
+      "matched_to_esco_v1_1_1": 153,
+      "match_rate": 1.0,
+      "unmatched_unique_labels": 0,
+      "unmatched_sample": []
+    },
+    "tech_test": {
+      "total_rows": 1164,
+      "unique_sentences": 425,
+      "rows_with_esco_label": 674,
+      "matched_to_esco_v1_1_1": 674,
+      "match_rate": 1.0,
+      "unmatched_unique_labels": 0,
+      "unmatched_sample": []
+    },
+    "house_val": {
+      "total_rows": 231,
+      "unique_sentences": 77,
+      "rows_with_esco_label": 136,
+      "matched_to_esco_v1_1_1": 136,
+      "match_rate": 1.0,
+      "unmatched_unique_labels": 0,
+      "unmatched_sample": []
+    },
+    "house_test": {
+      "total_rows": 891,
+      "unique_sentences": 326,
+      "rows_with_esco_label": 568,
+      "matched_to_esco_v1_1_1": 568,
+      "match_rate": 1.0,
+      "unmatched_unique_labels": 0,
+      "unmatched_sample": []
+    },
+    "techwolf_test": {
+      "total_rows": 588,
+      "unique_sentences": 326,
+      "rows_with_esco_label": 588,
+      "matched_to_esco_v1_1_1": 588,
+      "match_rate": 1.0,
+      "unmatched_unique_labels": 0,
+      "unmatched_sample": []
+    }
+  },
+  "splits": {
+    "esco_standalone": {
+      "row_count": 3007,
+      "split_sizes": {
+        "train": 2105,
+        "test": 451,
+        "val": 451
+      },
+      "split_groups": {
+        "train": 87,
+        "test": 19,
+        "val": 19
+      },
+      "text_leaks": {
+        "preferred_label": 0
+      },
+      "split_sha256": "99af3c58d57cc26d344b1691aec4158d369ca49ad4b635b6766194697b91bb75"
+    },
+    "onet_standalone": {
+      "row_count": 1016,
+      "split_sizes": {
+        "train": 712,
+        "test": 152,
+        "val": 152
+      },
+      "split_groups": {
+        "train": 322,
+        "test": 69,
+        "val": 69
+      },
+      "text_leaks": {
+        "title": 0
+      },
+      "split_sha256": "86be0572947393c267f4afbc757deca0000daaf3d53254fc1286b9ec6a74a543"
+    },
+    "esco_joint": {
+      "row_count": 3007,
+      "split_sizes": {
+        "train": 2105,
+        "test": 451,
+        "val": 451
+      },
+      "split_groups": {
+        "train": 87,
+        "test": 19,
+        "val": 19
+      },
+      "text_leaks": {
+        "preferred_label": 0
+      },
+      "split_sha256": "99af3c58d57cc26d344b1691aec4158d369ca49ad4b635b6766194697b91bb75"
+    },
+    "onet_joint": {
+      "row_count": 1016,
+      "split_sizes": {
+        "test": 127,
+        "train": 762,
+        "val": 127
+      },
+      "split_groups": {
+        "val": 51,
+        "test": 78,
+        "train": 331
+      },
+      "text_leaks": {
+        "title": 0
+      },
+      "split_sha256": "863eade684c84a1e1530023dd0bd612575b190a9cec3331535d8fb13cb97ad10"
+    },
+    "joint_crosswalk_diagnostics": {
+      "strategy": "esco_anchored_majority_alignment",
+      "num_connected_components": 23,
+      "matched_crosswalk_edges": 4210,
+      "largest_component_esco_fraction": 0.9943,
+      "largest_component_onet_fraction": 0.9656,
+      "largest_component_total_fraction": 0.9871,
+      "same_split_crosswalk_edges": 3573,
+      "cross_split_crosswalk_edges": 637,
+      "cross_split_edge_rate": 0.1513
+    }
+  }
+}

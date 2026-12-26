@@ -1,0 +1,199 @@
+{
+  "milestone": "milestone_1",
+  "generated_utc": "2026-12-26T06:54:43Z",
+  "file_count": 19,
+  "files": [
+    {
+      "dataset": "onet",
+      "rel_path": "onet/db_31_0_text.zip",
+      "url": "https://www.onetcenter.org/dl_files/database/db_31_0_text.zip",
+      "license": "CC BY 4.0",
+      "attribution": "U.S. Department of Labor, Employment and Training Administration (O*NET 31.0)",
+      "bytes": 13183034,
+      "sha256": "6883548adf5fde64cf6f801b35d15519c9225f2732c3cab0e281c652d16b23a9",
+      "retrieved_utc": "2026-12-26T06:54:03Z",
+      "extract_dir": "onet/db_31_0_text",
+      "extracted_file_count": 46
+    },
+    {
+      "dataset": "esco_onet_crosswalk",
+      "rel_path": "crosswalk/esco_onet_occupations_crosswalk.csv",
+      "url": "https://esco.ec.europa.eu/system/files/2023-08/ONET_%28Occupations%29_0_updated.csv",
+      "license": "CC BY 4.0",
+      "attribution": "European Commission (ESCO Secretariat) and U.S. Department of Labor (ETA)",
+      "bytes": 2986823,
+      "sha256": "82179a0a3340da97b63df90134d8d941ec3c2c478334d855b69e4dd57a91b620",
+      "retrieved_utc": "2026-12-26T06:54:05Z"
+    },
+    {
+      "dataset": "esco",
+      "rel_path": "esco/v1.1.1/occupations_en.csv",
+      "url": "https://raw.githubusercontent.com/tabiya-tech/tabiya-esco-datasets-and-tools/1a8a32efb786c7f72052c893b144beb911fa7db1/datasets/esco/v1.1.1/classification/en/csv/occupations_en.csv",
+      "license": "CC BY 4.0",
+      "attribution": "European Commission (ESCO v1.1.1 classification, mirrored via tabiya-tech/tabiya-esco-datasets-and-tools)",
+      "bytes": 2892880,
+      "sha256": "196b1b255273b3870ece6998925ec2ad4f97a7dee3a8487e186b6a0e67657074",
+      "retrieved_utc": "2026-12-26T06:54:08Z"
+    },
+    {
+      "dataset": "esco",
+      "rel_path": "esco/v1.1.1/skills_en.csv",
+      "url": "https://raw.githubusercontent.com/tabiya-tech/tabiya-esco-datasets-and-tools/1a8a32efb786c7f72052c893b144beb911fa7db1/datasets/esco/v1.1.1/classification/en/csv/skills_en.csv",
+      "license": "CC BY 4.0",
+      "attribution": "European Commission (ESCO v1.1.1 classification, mirrored via tabiya-tech/tabiya-esco-datasets-and-tools)",
+      "bytes": 9480418,
+      "sha256": "f2b183420e5ce663763e1bb338de75c2e99dab5a0a7337bed01a90fad95d13eb",
+      "retrieved_utc": "2026-12-26T06:54:17Z"
+    },
+    {
+      "dataset": "esco",
+      "rel_path": "esco/v1.1.1/ISCOGroups_en.csv",
+      "url": "https://raw.githubusercontent.com/tabiya-tech/tabiya-esco-datasets-and-tools/1a8a32efb786c7f72052c893b144beb911fa7db1/datasets/esco/v1.1.1/classification/en/csv/ISCOGroups_en.csv",
+      "license": "CC BY 4.0",
+      "attribution": "European Commission (ESCO v1.1.1 classification, mirrored via tabiya-tech/tabiya-esco-datasets-and-tools)",
+      "bytes": 970942,
+      "sha256": "f03497c7b60067fa8f2d3b26ed305b7c6ce0d7a1210cfa740e0640466a0e1899",
+      "retrieved_utc": "2026-12-26T06:54:18Z"
+    },
+    {
+      "dataset": "esco",
+      "rel_path": "esco/v1.1.1/skillGroups_en.csv",
+      "url": "https://raw.githubusercontent.com/tabiya-tech/tabiya-esco-datasets-and-tools/1a8a32efb786c7f72052c893b144beb911fa7db1/datasets/esco/v1.1.1/classification/en/csv/skillGroups_en.csv",
+      "license": "CC BY 4.0",
+      "attribution": "European Commission (ESCO v1.1.1 classification, mirrored via tabiya-tech/tabiya-esco-datasets-and-tools)",
+      "bytes": 337854,
+      "sha256": "595730bf4c4e1810455daecd5fa99abf52afa3bc7ec9e83a3ad7c516df57d615",
+      "retrieved_utc": "2026-12-26T06:54:20Z"
+    },
+    {
+      "dataset": "esco",
+      "rel_path": "esco/v1.1.1/skillsHierarchy_en.csv",
+      "url": "https://raw.githubusercontent.com/tabiya-tech/tabiya-esco-datasets-and-tools/1a8a32efb786c7f72052c893b144beb911fa7db1/datasets/esco/v1.1.1/classification/en/csv/skillsHierarchy_en.csv",
+      "license": "CC BY 4.0",
+      "attribution": "European Commission (ESCO v1.1.1 classification, mirrored via tabiya-tech/tabiya-esco-datasets-and-tools)",
+      "bytes": 383137,
+      "sha256": "bfaa44999cc30ac80e1178db9576f6e12a64966c809244cf91fff46cea845a00",
+      "retrieved_utc": "2026-12-26T06:54:21Z"
+    },
+    {
+      "dataset": "esco",
+      "rel_path": "esco/v1.1.1/occupationSkillRelations.csv",
+      "url": "https://raw.githubusercontent.com/tabiya-tech/tabiya-esco-datasets-and-tools/1a8a32efb786c7f72052c893b144beb911fa7db1/datasets/esco/v1.1.1/relations/csv/occupationSkillRelations.csv",
+      "license": "CC BY 4.0",
+      "attribution": "European Commission (ESCO v1.1.1 classification, mirrored via tabiya-tech/tabiya-esco-datasets-and-tools)",
+      "bytes": 21013705,
+      "sha256": "26ecea76e8c1103ebf39c6f5a3906b0bee6e238608c73c7979d31aa8cc68b963",
+      "retrieved_utc": "2026-12-26T06:54:31Z"
+    },
+    {
+      "dataset": "esco",
+      "rel_path": "esco/v1.1.1/skillSkillRelations.csv",
+      "url": "https://raw.githubusercontent.com/tabiya-tech/tabiya-esco-datasets-and-tools/1a8a32efb786c7f72052c893b144beb911fa7db1/datasets/esco/v1.1.1/relations/csv/skillSkillRelations.csv",
+      "license": "CC BY 4.0",
+      "attribution": "European Commission (ESCO v1.1.1 classification, mirrored via tabiya-tech/tabiya-esco-datasets-and-tools)",
+      "bytes": 999933,
+      "sha256": "bc4c930f5b03d9999e889306fc3f6e4640cdcc2c377e285a94e02f8b832072a8",
+      "retrieved_utc": "2026-12-26T06:54:33Z"
+    },
+    {
+      "dataset": "esco",
+      "rel_path": "esco/v1.1.1/broaderRelationsOccPillar.csv",
+      "url": "https://raw.githubusercontent.com/tabiya-tech/tabiya-esco-datasets-and-tools/1a8a32efb786c7f72052c893b144beb911fa7db1/datasets/esco/v1.1.1/relations/csv/broaderRelationsOccPillar.csv",
+      "license": "CC BY 4.0",
+      "attribution": "European Commission (ESCO v1.1.1 classification, mirrored via tabiya-tech/tabiya-esco-datasets-and-tools)",
+      "bytes": 507965,
+      "sha256": "3d0468c77da8c7837fe48c6e9e966459f5403dd1ad9855a96f03c3dd255da31d",
+      "retrieved_utc": "2026-12-26T06:54:34Z"
+    },
+    {
+      "dataset": "esco",
+      "rel_path": "esco/v1.1.1/broaderRelationsSkillPillar.csv",
+      "url": "https://raw.githubusercontent.com/tabiya-tech/tabiya-esco-datasets-and-tools/1a8a32efb786c7f72052c893b144beb911fa7db1/datasets/esco/v1.1.1/relations/csv/broaderRelationsSkillPillar.csv",
+      "license": "CC BY 4.0",
+      "attribution": "European Commission (ESCO v1.1.1 classification, mirrored via tabiya-tech/tabiya-esco-datasets-and-tools)",
+      "bytes": 3615635,
+      "sha256": "05cd226361765f66daed54e6ce01fdc733feebdb6070bcd3c1ddcd11b2a189cb",
+      "retrieved_utc": "2026-12-26T06:54:37Z"
+    },
+    {
+      "dataset": "skillspan_esco",
+      "rel_path": "skillspan_esco/tech_validation_annotations.csv",
+      "url": "https://raw.githubusercontent.com/jensjorisdecorte/Skill-Extraction-benchmark/19305c85e35a74fb2a5128d8ee3798b06470b596/data/tech_validation_annotations.csv",
+      "license": "Academic research dataset (see upstream readme.md)",
+      "attribution": "Zhang et al. (2022) and Decorte et al. (2022, 2023) via jensjorisdecorte/Skill-Extraction-benchmark",
+      "bytes": 44559,
+      "sha256": "3a436122f22ebf193193f6592cc2139fedc65d04a8b346f8b9b906e7d438ee3f",
+      "retrieved_utc": "2026-12-26T06:54:38Z"
+    },
+    {
+      "dataset": "skillspan_esco",
+      "rel_path": "skillspan_esco/tech_test_annotations.csv",
+      "url": "https://raw.githubusercontent.com/jensjorisdecorte/Skill-Extraction-benchmark/19305c85e35a74fb2a5128d8ee3798b06470b596/data/tech_test_annotations.csv",
+      "license": "Academic research dataset (see upstream readme.md)",
+      "attribution": "Zhang et al. (2022) and Decorte et al. (2022, 2023) via jensjorisdecorte/Skill-Extraction-benchmark",
+      "bytes": 169045,
+      "sha256": "af6f0507015a7acb0668315a6388c780611e4fd859626b46e242abf172278184",
+      "retrieved_utc": "2026-12-26T06:54:39Z"
+    },
+    {
+      "dataset": "skillspan_esco",
+      "rel_path": "skillspan_esco/house_validation_annotations.csv",
+      "url": "https://raw.githubusercontent.com/jensjorisdecorte/Skill-Extraction-benchmark/19305c85e35a74fb2a5128d8ee3798b06470b596/data/house_validation_annotations.csv",
+      "license": "Academic research dataset (see upstream readme.md)",
+      "attribution": "Zhang et al. (2022) and Decorte et al. (2022, 2023) via jensjorisdecorte/Skill-Extraction-benchmark",
+      "bytes": 78452,
+      "sha256": "4cc21f54af010c73e2f8696ed55a7ae4b8389552573dd79185d666dd2047bfe4",
+      "retrieved_utc": "2026-12-26T06:54:39Z"
+    },
+    {
+      "dataset": "skillspan_esco",
+      "rel_path": "skillspan_esco/house_test_annotations.csv",
+      "url": "https://raw.githubusercontent.com/jensjorisdecorte/Skill-Extraction-benchmark/19305c85e35a74fb2a5128d8ee3798b06470b596/data/house_test_annotations.csv",
+      "license": "Academic research dataset (see upstream readme.md)",
+      "attribution": "Zhang et al. (2022) and Decorte et al. (2022, 2023) via jensjorisdecorte/Skill-Extraction-benchmark",
+      "bytes": 222310,
+      "sha256": "0050dcaa3ae37c01597ee525b5bc0dd283f209398ee93fb4e316609ba4ce5890",
+      "retrieved_utc": "2026-12-26T06:54:40Z"
+    },
+    {
+      "dataset": "skillspan_esco",
+      "rel_path": "skillspan_esco/techwolf_test_annotations.csv",
+      "url": "https://raw.githubusercontent.com/jensjorisdecorte/Skill-Extraction-benchmark/19305c85e35a74fb2a5128d8ee3798b06470b596/data/techwolf_test_annotations.csv",
+      "license": "Academic research dataset (see upstream readme.md)",
+      "attribution": "Zhang et al. (2022) and Decorte et al. (2022, 2023) via jensjorisdecorte/Skill-Extraction-benchmark",
+      "bytes": 96509,
+      "sha256": "e2af8df7f515b9c1d5ca7dd87f892ed456255ee38d7f76fd6b3c8b102823c34a",
+      "retrieved_utc": "2026-12-26T06:54:41Z"
+    },
+    {
+      "dataset": "skillspan_esco",
+      "rel_path": "skillspan_esco/skills_en_label.txt",
+      "url": "https://raw.githubusercontent.com/jensjorisdecorte/Skill-Extraction-benchmark/19305c85e35a74fb2a5128d8ee3798b06470b596/data/skills_en_label.txt",
+      "license": "Academic research dataset (see upstream readme.md)",
+      "attribution": "Zhang et al. (2022) and Decorte et al. (2022, 2023) via jensjorisdecorte/Skill-Extraction-benchmark",
+      "bytes": 393643,
+      "sha256": "1a809c7d4b7d028cf5e46717ac7e3575361335ed24c51fd8ee5832528513e348",
+      "retrieved_utc": "2026-12-26T06:54:42Z"
+    },
+    {
+      "dataset": "skillspan_esco",
+      "rel_path": "skillspan_esco/esco_priors.json",
+      "url": "https://raw.githubusercontent.com/jensjorisdecorte/Skill-Extraction-benchmark/19305c85e35a74fb2a5128d8ee3798b06470b596/data/esco_priors.json",
+      "license": "Academic research dataset (see upstream readme.md)",
+      "attribution": "Zhang et al. (2022) and Decorte et al. (2022, 2023) via jensjorisdecorte/Skill-Extraction-benchmark",
+      "bytes": 258068,
+      "sha256": "a42792e65c666ab221a71597de5fa587a745a1a924b59262b8da59c329bf28d8",
+      "retrieved_utc": "2026-12-26T06:54:43Z"
+    },
+    {
+      "dataset": "skillspan_esco",
+      "rel_path": "skillspan_esco/readme.md",
+      "url": "https://raw.githubusercontent.com/jensjorisdecorte/Skill-Extraction-benchmark/19305c85e35a74fb2a5128d8ee3798b06470b596/readme.md",
+      "license": "Academic research dataset (see upstream readme.md)",
+      "attribution": "Zhang et al. (2022) and Decorte et al. (2022, 2023) via jensjorisdecorte/Skill-Extraction-benchmark",
+      "bytes": 3584,
+      "sha256": "2bb4711e72d8ac1fb6da01e4fe2d65003dd467e237cd92665b42464be5fa0a51",
+      "retrieved_utc": "2026-12-26T06:54:43Z"
+    }
+  ]
+}
