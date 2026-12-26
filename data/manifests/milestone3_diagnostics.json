@@ -1,0 +1,50 @@
+{
+  "generated_utc": "2026-12-26T07:43:52Z",
+  "seed": 42,
+  "integrity_checks": {
+    "kkni_rel_missing_qual": 0,
+    "kkni_rel_missing_unit": 0
+  },
+  "kbji": {
+    "rows_raw": 2380,
+    "rows_clean": 2380,
+    "unique_isco_4digit": 447,
+    "unique_isco_3digit": 130
+  },
+  "kbji_esco_bridge": {
+    "kbji_occupations_total": 2380,
+    "kbji_occupations_linked_to_esco_isco4": 2143,
+    "kbji_esco_coverage_rate": 0.9004,
+    "shared_isco4_groups": 420
+  },
+  "skkni_kkni": {
+    "skkni_docs_raw": 1251,
+    "skkni_docs_dropped_inactive": 316,
+    "skkni_docs_applied": 935,
+    "skkni_units_unique": 29736,
+    "kkni_docs_raw": 208,
+    "kkni_docs_dropped_inactive": 20,
+    "kkni_levels_dropped_no_units": 8,
+    "kkni_qualifications_clean": 1638,
+    "kkni_docs_clean": 183,
+    "kkni_with_named_positions": 1638,
+    "kkni_unit_relations": 31577,
+    "kkni_essential_inti": 10424,
+    "kkni_optional_pilihan": 21153
+  },
+  "kkni_split_audit": {
+    "row_count": 1638,
+    "split_sizes": {
+      "test": 246,
+      "train": 1147,
+      "val": 245
+    },
+    "split_groups": {
+      "test": 28,
+      "val": 28,
+      "train": 127
+    },
+    "text_leaks": {},
+    "split_sha256": "65a58a33f03ec8cc8b49117189f25bd0929f4d13b5adb7dc566a3c99485f3bef"
+  }
+}

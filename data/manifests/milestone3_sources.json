@@ -1,0 +1,47 @@
+{
+  "milestone": "milestone_3_indonesian",
+  "generated_utc": "2026-12-26T07:41:57Z",
+  "file_count": 4,
+  "files": [
+    {
+      "dataset": "kbji_2026",
+      "rel_path": "kbji/kbji_2026_jabatan.csv",
+      "url": "https://raw.githubusercontent.com/alvinvigo/KBJI2026-KBLI2025/099d0634c46033afdad151d629fdcd0431cdc2cb/output/kbji_2026_jabatan.csv",
+      "license": "BPS & Kemnaker RI non-commercial public standard (KBJI 2026)",
+      "attribution": "Badan Pusat Statistik & Kementerian Ketenagakerjaan RI (via alvinvigo/KBJI2026-KBLI2025@099d0634c4)",
+      "bytes": 2717811,
+      "sha256": "0ad0e495c5c5a53a67b29d23a0af982c984e7a57b696b76ae49e846d29a3db55",
+      "retrieved_utc": "2026-12-26T07:41:57Z"
+    },
+    {
+      "dataset": "kbji_2026",
+      "rel_path": "kbji/kbji_2026_hierarki.csv",
+      "url": "https://raw.githubusercontent.com/alvinvigo/KBJI2026-KBLI2025/099d0634c46033afdad151d629fdcd0431cdc2cb/output/kbji_2026_hierarki.csv",
+      "license": "BPS & Kemnaker RI non-commercial public standard (KBJI 2026)",
+      "attribution": "Badan Pusat Statistik & Kementerian Ketenagakerjaan RI (via alvinvigo/KBJI2026-KBLI2025@099d0634c4)",
+      "bytes": 3839306,
+      "sha256": "3286be1c0adda923fc300529f8f06f871a24ec3ceed51c593b88bce4d9cf8241",
+      "retrieved_utc": "2026-12-26T07:41:57Z"
+    },
+    {
+      "dataset": "kkni_kemnaker",
+      "rel_path": "skkni/kemnaker_kkni_documents.json",
+      "url": "https://skkni-api.kemnaker.go.id/v1/public/kkni-documents",
+      "license": "Public Indonesian government standard (Kemnaker RI)",
+      "attribution": "Kementerian Ketenagakerjaan Republik Indonesia (skkni.kemnaker.go.id)",
+      "bytes": 26785975,
+      "sha256": "aec1d4f96f650d88b9b153a8de117759316717c36202aad3700ae86905e08e06",
+      "retrieved_utc": "2026-12-26T07:41:57Z"
+    },
+    {
+      "dataset": "skkni_kemnaker",
+      "rel_path": "skkni/kemnaker_skkni_documents.json",
+      "url": "https://skkni-api.kemnaker.go.id/v1/public/documents/with-units",
+      "license": "Public Indonesian government standard (Kemnaker RI)",
+      "attribution": "Kementerian Ketenagakerjaan Republik Indonesia (skkni.kemnaker.go.id)",
+      "bytes": 14280955,
+      "sha256": "c0a468b84e20ca88293a7ac9db3003795d6788902dd6fff261ed2dcc2b91b1d6",
+      "retrieved_utc": "2026-12-26T07:41:57Z"
+    }
+  ]
+}
